@@ -2,14 +2,24 @@
   "name": "M²StageView",
   "short_name": "M²StageView",
   "description": "Offline StageView, Setlist Studio and BPM metronome",
-  "start_url": "./M2StageView_V125_PWA.html",
+  "start_url": "./M2StageView_V126_PWA_MetronomeAccent.html",
   "scope": "./",
   "display": "fullscreen",
   "orientation": "landscape",
   "background_color": "#08111f",
   "theme_color": "#08111f",
   "icons": [
-    {"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},
-    {"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
   ]
 }
