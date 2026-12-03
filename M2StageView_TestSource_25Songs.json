@@ -1,0 +1,259 @@
+{
+  "format": "M2StageViewLibrary",
+  "version": 2,
+  "source": {
+    "name": "25 Song iPad Test"
+  },
+  "songs": [
+    {
+      "id": "test-01",
+      "title": "Test Song 01",
+      "artist": "M² Test Band",
+      "chord": "E",
+      "bpm": 91,
+      "durationSeconds": 183,
+      "youtubeUrl": "",
+      "ultimateGuitarUrl": ""
+    },
+    {
+      "id": "test-02",
+      "title": "Test Song 02",
+      "artist": "M² Test Band",
+      "chord": "A",
+      "bpm": 92,
+      "durationSeconds": 186,
+      "youtubeUrl": "",
+      "ultimateGuitarUrl": ""
+    },
+    {
+      "id": "test-03",
+      "title": "Test Song 03",
+      "artist": "M² Test Band",
+      "chord": "D",
+      "bpm": 93,
+      "durationSeconds": 189,
+      "youtubeUrl": "",
+      "ultimateGuitarUrl": ""
+    },
+    {
+      "id": "test-04",
+      "title": "Test Song 04",
+      "artist": "M² Test Band",
+      "chord": "G",
+      "bpm": 94,
+      "durationSeconds": 192,
+      "youtubeUrl": "",
+      "ultimateGuitarUrl": ""
+    },
+    {
+      "id": "test-05",
+      "title": "Test Song 05",
+      "artist": "M² Test Band",
+      "chord": "C",
+      "bpm": 95,
+      "durationSeconds": 195,
+      "youtubeUrl": "",
+      "ultimateGuitarUrl": ""
+    },
+    {
+      "id": "test-06",
+      "title": "Test Song 06",
+      "artist": "M² Test Band",
+      "chord": "E",
+      "bpm": 96,
+      "durationSeconds": 198,
+      "youtubeUrl": "",
+      "ultimateGuitarUrl": ""
+    },
+    {
+      "id": "test-07",
+      "title": "Test Song 07",
+      "artist": "M² Test Band",
+      "chord": "A",
+      "bpm": 97,
+      "durationSeconds": 201,
+      "youtubeUrl": "",
+      "ultimateGuitarUrl": ""
+    },
+    {
+      "id": "test-08",
+      "title": "Test Song 08",
+      "artist": "M² Test Band",
+      "chord": "D",
+      "bpm": 98,
+      "durationSeconds": 204,
+      "youtubeUrl": "",
+      "ultimateGuitarUrl": ""
+    },
+    {
+      "id": "test-09",
+      "title": "Test Song 09",
+      "artist": "M² Test Band",
+      "chord": "G",
+      "bpm": 99,
+      "durationSeconds": 207,
+      "youtubeUrl": "",
+      "ultimateGuitarUrl": ""
+    },
+    {
+      "id": "test-10",
+      "title": "Test Song 10",
+      "artist": "M² Test Band",
+      "chord": "C",
+      "bpm": 100,
+      "durationSeconds": 210,
+      "youtubeUrl": "",
+      "ultimateGuitarUrl": ""
+    },
+    {
+      "id": "test-11",
+      "title": "Test Song 11",
+      "artist": "M² Test Band",
+      "chord": "E",
+      "bpm": 101,
+      "durationSeconds": 213,
+      "youtubeUrl": "",
+      "ultimateGuitarUrl": ""
+    },
+    {
+      "id": "test-12",
+      "title": "Test Song 12",
+      "artist": "M² Test Band",
+      "chord": "A",
+      "bpm": 102,
+      "durationSeconds": 216,
+      "youtubeUrl": "",
+      "ultimateGuitarUrl": ""
+    },
+    {
+      "id": "test-13",
+      "title": "Test Song 13",
+      "artist": "M² Test Band",
+      "chord": "D",
+      "bpm": 103,
+      "durationSeconds": 219,
+      "youtubeUrl": "",
+      "ultimateGuitarUrl": ""
+    },
+    {
+      "id": "test-14",
+      "title": "Test Song 14",
+      "artist": "M² Test Band",
+      "chord": "G",
+      "bpm": 104,
+      "durationSeconds": 222,
+      "youtubeUrl": "",
+      "ultimateGuitarUrl": ""
+    },
+    {
+      "id": "test-15",
+      "title": "Test Song 15",
+      "artist": "M² Test Band",
+      "chord": "C",
+      "bpm": 105,
+      "durationSeconds": 225,
+      "youtubeUrl": "",
+      "ultimateGuitarUrl": ""
+    },
+    {
+      "id": "test-16",
+      "title": "Test Song 16",
+      "artist": "M² Test Band",
+      "chord": "E",
+      "bpm": 106,
+      "durationSeconds": 228,
+      "youtubeUrl": "",
+      "ultimateGuitarUrl": ""
+    },
+    {
+      "id": "test-17",
+      "title": "Test Song 17",
+      "artist": "M² Test Band",
+      "chord": "A",
+      "bpm": 107,
+      "durationSeconds": 231,
+      "youtubeUrl": "",
+      "ultimateGuitarUrl": ""
+    },
+    {
+      "id": "test-18",
+      "title": "Test Song 18",
+      "artist": "M² Test Band",
+      "chord": "D",
+      "bpm": 108,
+      "durationSeconds": 234,
+      "youtubeUrl": "",
+      "ultimateGuitarUrl": ""
+    },
+    {
+      "id": "test-19",
+      "title": "Test Song 19",
+      "artist": "M² Test Band",
+      "chord": "G",
+      "bpm": 109,
+      "durationSeconds": 237,
+      "youtubeUrl": "",
+      "ultimateGuitarUrl": ""
+    },
+    {
+      "id": "test-20",
+      "title": "Test Song 20",
+      "artist": "M² Test Band",
+      "chord": "C",
+      "bpm": 110,
+      "durationSeconds": 240,
+      "youtubeUrl": "",
+      "ultimateGuitarUrl": ""
+    },
+    {
+      "id": "test-21",
+      "title": "Test Song 21",
+      "artist": "M² Test Band",
+      "chord": "E",
+      "bpm": 111,
+      "durationSeconds": 243,
+      "youtubeUrl": "",
+      "ultimateGuitarUrl": ""
+    },
+    {
+      "id": "test-22",
+      "title": "Test Song 22",
+      "artist": "M² Test Band",
+      "chord": "A",
+      "bpm": 112,
+      "durationSeconds": 246,
+      "youtubeUrl": "",
+      "ultimateGuitarUrl": ""
+    },
+    {
+      "id": "test-23",
+      "title": "Test Song 23",
+      "artist": "M² Test Band",
+      "chord": "D",
+      "bpm": 113,
+      "durationSeconds": 249,
+      "youtubeUrl": "",
+      "ultimateGuitarUrl": ""
+    },
+    {
+      "id": "test-24",
+      "title": "Test Song 24",
+      "artist": "M² Test Band",
+      "chord": "G",
+      "bpm": 114,
+      "durationSeconds": 252,
+      "youtubeUrl": "",
+      "ultimateGuitarUrl": ""
+    },
+    {
+      "id": "test-25",
+      "title": "Test Song 25",
+      "artist": "M² Test Band",
+      "chord": "C",
+      "bpm": 115,
+      "durationSeconds": 255,
+      "youtubeUrl": "",
+      "ultimateGuitarUrl": ""
+    }
+  ]
+}

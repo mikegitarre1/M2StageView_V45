@@ -1,12 +1,6 @@
 {
-  "format": "SetlistStageView",
-  "version": 116,
-  "songpool": [],
-  "setlists": {
-    "Default Setlist": []
-  },
-  "gear": {},
-  "noteData": {},
-  "tuningData": {},
-  "linkData": {}
+  "format": "M2StageViewSetlist",
+  "version": 2,
+  "name": "Default Setlist",
+  "entries": []
 }
